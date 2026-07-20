@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|c:\\users\\user\\downloads\\grounded-steamrip.com\\grounded\\funda de sistemas\\lab02\\practica_pc1\\practica_pc1\\formtratamientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|solutionrelative:practica_pc1\\formtratamientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\practica_pc1\\controllers\\tratamientocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|solutionrelative:practica_pc1\\controllers\\tratamientocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\practica_pc1\\formpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|solutionrelative:practica_pc1\\formpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\practica_pc1\\controllers\\pacientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|solutionrelative:practica_pc1\\controllers\\pacientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\practica_pc1\\entities\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|solutionrelative:practica_pc1\\entities\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\practica_pc1\\formtratamientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|solutionrelative:practica_pc1\\formtratamientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\practica_pc1\\formpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|solutionrelative:practica_pc1\\formpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\practica_pc1\\entities\\tratamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB9223B2-49EF-41EC-8EF7-0544E6F90DD5}|Practica_PC1\\Practica_PC1.csproj|solutionrelative:practica_pc1\\entities\\tratamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormTratamientos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\FormTratamientos.cs",
+              "RelativeDocumentMoniker": "Practica_PC1\\FormTratamientos.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\FormTratamientos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Practica_PC1\\FormTratamientos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T21:35:25.314Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormPaciente.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\FormPaciente.cs",
+              "RelativeDocumentMoniker": "Practica_PC1\\FormPaciente.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\FormPaciente.cs",
+              "RelativeToolTip": "Practica_PC1\\FormPaciente.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowEUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T21:21:15.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TratamientoController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\controllers\\TratamientoController.cs",
+              "RelativeDocumentMoniker": "Practica_PC1\\controllers\\TratamientoController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\controllers\\TratamientoController.cs",
+              "RelativeToolTip": "Practica_PC1\\controllers\\TratamientoController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T20:48:28.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PacienteController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\controllers\\PacienteController.cs",
+              "RelativeDocumentMoniker": "Practica_PC1\\controllers\\PacienteController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\controllers\\PacienteController.cs",
+              "RelativeToolTip": "Practica_PC1\\controllers\\PacienteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T20:48:15.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\entities\\Paciente.cs",
+              "RelativeDocumentMoniker": "Practica_PC1\\entities\\Paciente.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\entities\\Paciente.cs",
+              "RelativeToolTip": "Practica_PC1\\entities\\Paciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T20:38:46.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormTratamientos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\FormTratamientos.cs",
+              "RelativeDocumentMoniker": "Practica_PC1\\FormTratamientos.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\FormTratamientos.cs",
+              "RelativeToolTip": "Practica_PC1\\FormTratamientos.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T21:50:59.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormPaciente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\FormPaciente.cs",
+              "RelativeDocumentMoniker": "Practica_PC1\\FormPaciente.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\FormPaciente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Practica_PC1\\FormPaciente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T20:36:41.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Tratamiento.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\entities\\Tratamiento.cs",
+              "RelativeDocumentMoniker": "Practica_PC1\\entities\\Tratamiento.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Grounded-SteamRIP.com\\Grounded\\Funda de sistemas\\lab02\\Practica_PC1\\Practica_PC1\\entities\\Tratamiento.cs",
+              "RelativeToolTip": "Practica_PC1\\entities\\Tratamiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T20:43:17.166Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

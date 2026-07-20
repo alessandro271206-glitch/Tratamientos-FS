@@ -1,0 +1,12 @@
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\bin\Debug\Practica_PC1.exe.config
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\bin\Debug\Practica_PC1.exe
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\bin\Debug\Practica_PC1.pdb
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.FormPaciente.resources
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.Properties.Resources.resources
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.csproj.GenerateResource.cache
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.exe
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.pdb
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.exe.config
+C:\Users\User\Downloads\Grounded-SteamRIP.com\Grounded\Funda de sistemas\lab02\Practica_PC1\Practica_PC1\obj\Debug\Practica_PC1.FormTratamientos.resources
